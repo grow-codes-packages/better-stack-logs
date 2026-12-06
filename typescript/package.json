@@ -72,14 +72,14 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@opentelemetry/api": "^1.9.1",
-    "undici": "^7.30.2"
+    "@opentelemetry/api": "^1.10.0",
+    "undici": "^8.13.1"
   },
   "peerDependencies": {
     "pino": ">=9.0.0",
     "winston": "^3.10.0",
     "winston-transport": "^4.7.0",
-    "@opentelemetry/api": "^1.9.0"
+    "@opentelemetry/api": "^1.10.0"
   },
   "peerDependenciesMeta": {
     "pino": {
@@ -101,8 +101,8 @@
     "winston-transport": "^4.9.0",
     "ajv": "^8.20.0",
     "@eslint/js": "^10.0.1",
-    "@opentelemetry/api": "^1.9.1",
-    "@types/node": "^22.19.0",
+    "@opentelemetry/api": "^1.10.0",
+    "@types/node": "^26.6.6",
     "@vitest/coverage-v8": "^5.1.1",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
