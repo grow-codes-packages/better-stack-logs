@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/better-stack-logs/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 1 directory with 2 updates ([#24](https://github.com/grow-codes-packages/better-stack-logs/issues/24)) ([0c3f780](https://github.com/grow-codes-packages/better-stack-logs/commit/0c3f7805395c96c669d1e21aed0238aa4e25229e))
+
 ## [0.2.0](https://github.com/grow-codes-packages/better-stack-logs/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

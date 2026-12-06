@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/better-stack-logs/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#26](https://github.com/grow-codes-packages/better-stack-logs/issues/26)) ([e863efd](https://github.com/grow-codes-packages/better-stack-logs/commit/e863efd4e7af15bd522b7039a039abc836ab26c9))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#25](https://github.com/grow-codes-packages/better-stack-logs/issues/25)) ([dffcbc8](https://github.com/grow-codes-packages/better-stack-logs/commit/dffcbc8f7bb6b053fbd91ba6983198c74a28213f))
+
 ## [0.2.0](https://github.com/grow-codes-packages/better-stack-logs/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 
