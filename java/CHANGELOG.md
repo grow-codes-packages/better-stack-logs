@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/better-stack-logs/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump org.apache.maven:apache-maven from 3.10.1 to 3.10.2 in /java in the java group across 1 directory ([#23](https://github.com/grow-codes-packages/better-stack-logs/issues/23)) ([d672e93](https://github.com/grow-codes-packages/better-stack-logs/commit/d672e9311b423ae759d7f8ef8213af26b68179dd))
+
 ## [0.2.0](https://github.com/grow-codes-packages/better-stack-logs/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
